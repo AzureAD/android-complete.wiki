@@ -16,7 +16,7 @@ Currently the following features are supported:
 ```groovy
 //Add the plugin
 plugins {
-  id 'com.microsoft.identity.buildsystem' version '1.0'
+  id 'com.microsoft.identity.buildsystem' version '0.0.1'
 }
 //Configure the plugin
 buildSystem {
