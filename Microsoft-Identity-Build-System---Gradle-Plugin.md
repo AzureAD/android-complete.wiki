@@ -11,7 +11,7 @@ Currently the following features are supported:
 
 ## Usage
 
-> NOTE: The plugin is specifically to extend/configure android projects.  As a result the android gradle plugin must be applied to your project in order to apply this plugin.  If there is interest we may consider making a version independent of android gradle pluging.
+> NOTE: The plugin is specifically to extend/configure android projects.  As a result the android gradle plugin must be applied to your project in order to apply this plugin.  If there is interest we may consider making a version independent of android gradle plugin.
 
 ```groovy
 //Add the plugin
