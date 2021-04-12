@@ -1,0 +1,1 @@
+This is the wiki for the android-complete project.  The android-complete project is a gradle root project and tools for managing the build of all of the Microsoft android libraries related to identity.  Of particular note is the com.microsoft.identity.buildysystem gradle plugin which encapsulates gradle tasks and configuration in one place for multiple Android projects/builds.  
